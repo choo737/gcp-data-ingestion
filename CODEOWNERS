@@ -1,0 +1,9 @@
+# Default platform reviewers for ingestion modules, pipelines, schemas, and stages.
+# Replace @example-org/* and @choo737 with real GitHub teams on Day 0.
+# @choo737 stays on every rule so the public template always has a valid owner.
+* @choo737
+/modules/ingestion/ @choo737 @example-org/data-platform-leads
+/schemas/ @choo737 @example-org/data-platform-leads
+/workflows/ @choo737 @example-org/data-platform-leads
+/jobs/ @choo737 @example-org/data-engineering-leads
+/stages/ @choo737 @example-org/data-platform-leads

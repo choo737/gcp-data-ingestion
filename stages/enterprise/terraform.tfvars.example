@@ -1,0 +1,32 @@
+# ==============================================================================
+# SECTION 1: MUST EDIT (Customer-Specific Inputs)
+# ==============================================================================
+# Store project-specific overrides inside untracked custom.auto.tfvars or envs/<env>.tfvars.
+environment = "dev"
+# domain_name           = ""
+# alert_email_addresses = ["ops@example.com"]
+
+# ==============================================================================
+# SECTION 2: OPTIONAL FEATURE TOGGLES & PIPELINES (Safe Defaults)
+# ==============================================================================
+enable_pubsub_stream        = false
+enable_batch_job            = false
+enable_datastream_cdc       = false
+enable_pipeline_workflow    = true
+enable_schedule             = true
+enable_gcs_eventarc_trigger = false
+
+# ==============================================================================
+# SECTION 3: AUTO-LINKED (Populated by scripts/link-stages.sh in 00_linked.auto.tfvars.json — Keep Commented)
+# ==============================================================================
+# core_storage_project_id    = "example-core-project"
+# etl_compute_project_id     = "example-etl-project"
+# bronze_dataset_id          = "ent_bronze_raw"
+# quarantine_dataset_id      = "ent_quarantine"
+# landing_bucket_name        = "example-core-project-landing"
+# dataform_repository_name   = "ent-medallion"
+# vpc_id                     = "projects/example-net/global/networks/shared-vpc"
+# subnet_id                  = "projects/example-net/regions/asia-southeast1/subnetworks/data-sub"
+# kms_key_id                 = "projects/example-gov/locations/asia-southeast1/keyRings/kr/cryptoKeys/k"
+# prefix                     = "ent"
+# delete_contents_on_destroy = false
